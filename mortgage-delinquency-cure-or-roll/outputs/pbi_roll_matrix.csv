@@ -1,0 +1,220 @@
+period,period_order,from_state,from_order,to_state,to_order,pause_related,loans
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,120+ days,4,False,12993
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,120+ days,4,True,13324
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,30 days,1,False,154
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,30 days,1,True,106
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,60 days,2,False,84
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,60 days,2,True,76
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,90 days,3,False,133
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,90 days,3,True,60
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,Current,0,False,1622
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,Current,0,True,1404
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,Ended in default,8,False,96
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,Ended in default,8,True,14
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,Home taken,5,False,47
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,Home taken,5,True,8
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,Paid off,7,False,291
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,Paid off,7,True,184
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,Removed,9,False,57
+After COVID (Jan 2022 to Mar 2026),3,120+ days,4,Removed,9,True,23
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,120+ days,4,False,7
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,120+ days,4,True,4
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,30 days,1,False,15531
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,30 days,1,True,2132
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,60 days,2,False,5336
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,60 days,2,True,1679
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,90 days,3,False,46
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,90 days,3,True,10
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,Current,0,False,15563
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,Current,0,True,1460
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,Paid off,7,False,472
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,Paid off,7,True,55
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,Removed,9,False,29
+After COVID (Jan 2022 to Mar 2026),3,30 days,1,Removed,9,True,4
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,120+ days,4,False,29
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,120+ days,4,True,11
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,30 days,1,False,1393
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,30 days,1,True,215
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,60 days,2,False,2945
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,60 days,2,True,636
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,90 days,3,False,2514
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,90 days,3,True,1427
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,Current,0,False,1712
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,Current,0,True,360
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,Paid off,7,False,104
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,Paid off,7,True,28
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,Removed,9,False,9
+After COVID (Jan 2022 to Mar 2026),3,60 days,2,Removed,9,True,2
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,120+ days,4,False,1536
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,120+ days,4,True,1272
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,30 days,1,False,161
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,30 days,1,True,32
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,60 days,2,False,367
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,60 days,2,True,91
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,90 days,3,False,686
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,90 days,3,True,244
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,Current,0,False,527
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,Current,0,True,212
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,Ended in default,8,False,1
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,Paid off,7,False,65
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,Paid off,7,True,20
+After COVID (Jan 2022 to Mar 2026),3,90 days,3,Removed,9,False,7
+After COVID (Jan 2022 to Mar 2026),3,Current,0,120+ days,4,False,25
+After COVID (Jan 2022 to Mar 2026),3,Current,0,120+ days,4,True,13
+After COVID (Jan 2022 to Mar 2026),3,Current,0,30 days,1,False,19981
+After COVID (Jan 2022 to Mar 2026),3,Current,0,30 days,1,True,2489
+After COVID (Jan 2022 to Mar 2026),3,Current,0,60 days,2,False,136
+After COVID (Jan 2022 to Mar 2026),3,Current,0,60 days,2,True,18
+After COVID (Jan 2022 to Mar 2026),3,Current,0,90 days,3,False,23
+After COVID (Jan 2022 to Mar 2026),3,Current,0,90 days,3,True,6
+After COVID (Jan 2022 to Mar 2026),3,Current,0,Current,0,False,3618728
+After COVID (Jan 2022 to Mar 2026),3,Current,0,Current,0,True,1311
+After COVID (Jan 2022 to Mar 2026),3,Current,0,Paid off,7,False,27976
+After COVID (Jan 2022 to Mar 2026),3,Current,0,Paid off,7,True,10
+After COVID (Jan 2022 to Mar 2026),3,Current,0,Removed,9,False,207
+Before COVID (to Feb 2020),1,120+ days,4,120+ days,4,False,5704
+Before COVID (to Feb 2020),1,120+ days,4,120+ days,4,True,1454
+Before COVID (to Feb 2020),1,120+ days,4,30 days,1,False,54
+Before COVID (to Feb 2020),1,120+ days,4,30 days,1,True,15
+Before COVID (to Feb 2020),1,120+ days,4,60 days,2,False,40
+Before COVID (to Feb 2020),1,120+ days,4,60 days,2,True,7
+Before COVID (to Feb 2020),1,120+ days,4,90 days,3,False,68
+Before COVID (to Feb 2020),1,120+ days,4,90 days,3,True,33
+Before COVID (to Feb 2020),1,120+ days,4,Current,0,False,561
+Before COVID (to Feb 2020),1,120+ days,4,Current,0,True,182
+Before COVID (to Feb 2020),1,120+ days,4,Ended in default,8,False,67
+Before COVID (to Feb 2020),1,120+ days,4,Ended in default,8,True,1
+Before COVID (to Feb 2020),1,120+ days,4,Home taken,5,False,80
+Before COVID (to Feb 2020),1,120+ days,4,Home taken,5,True,1
+Before COVID (to Feb 2020),1,120+ days,4,Paid off,7,False,107
+Before COVID (to Feb 2020),1,120+ days,4,Paid off,7,True,21
+Before COVID (to Feb 2020),1,120+ days,4,Removed,9,False,11
+Before COVID (to Feb 2020),1,120+ days,4,Removed,9,True,1
+Before COVID (to Feb 2020),1,30 days,1,120+ days,4,False,10
+Before COVID (to Feb 2020),1,30 days,1,120+ days,4,True,2
+Before COVID (to Feb 2020),1,30 days,1,30 days,1,False,11854
+Before COVID (to Feb 2020),1,30 days,1,30 days,1,True,439
+Before COVID (to Feb 2020),1,30 days,1,60 days,2,False,3881
+Before COVID (to Feb 2020),1,30 days,1,60 days,2,True,648
+Before COVID (to Feb 2020),1,30 days,1,90 days,3,False,29
+Before COVID (to Feb 2020),1,30 days,1,90 days,3,True,2
+Before COVID (to Feb 2020),1,30 days,1,Current,0,False,17902
+Before COVID (to Feb 2020),1,30 days,1,Current,0,True,394
+Before COVID (to Feb 2020),1,30 days,1,Paid off,7,False,478
+Before COVID (to Feb 2020),1,30 days,1,Paid off,7,True,26
+Before COVID (to Feb 2020),1,30 days,1,Removed,9,False,12
+Before COVID (to Feb 2020),1,60 days,2,120+ days,4,False,15
+Before COVID (to Feb 2020),1,60 days,2,120+ days,4,True,4
+Before COVID (to Feb 2020),1,60 days,2,30 days,1,False,952
+Before COVID (to Feb 2020),1,60 days,2,30 days,1,True,62
+Before COVID (to Feb 2020),1,60 days,2,60 days,2,False,2033
+Before COVID (to Feb 2020),1,60 days,2,60 days,2,True,314
+Before COVID (to Feb 2020),1,60 days,2,90 days,3,False,1787
+Before COVID (to Feb 2020),1,60 days,2,90 days,3,True,537
+Before COVID (to Feb 2020),1,60 days,2,Current,0,False,1108
+Before COVID (to Feb 2020),1,60 days,2,Current,0,True,108
+Before COVID (to Feb 2020),1,60 days,2,Ended in default,8,False,2
+Before COVID (to Feb 2020),1,60 days,2,Home taken,5,False,1
+Before COVID (to Feb 2020),1,60 days,2,Paid off,7,False,107
+Before COVID (to Feb 2020),1,60 days,2,Paid off,7,True,12
+Before COVID (to Feb 2020),1,90 days,3,120+ days,4,False,1183
+Before COVID (to Feb 2020),1,90 days,3,120+ days,4,True,396
+Before COVID (to Feb 2020),1,90 days,3,30 days,1,False,98
+Before COVID (to Feb 2020),1,90 days,3,30 days,1,True,10
+Before COVID (to Feb 2020),1,90 days,3,60 days,2,False,221
+Before COVID (to Feb 2020),1,90 days,3,60 days,2,True,40
+Before COVID (to Feb 2020),1,90 days,3,90 days,3,False,495
+Before COVID (to Feb 2020),1,90 days,3,90 days,3,True,360
+Before COVID (to Feb 2020),1,90 days,3,Current,0,False,268
+Before COVID (to Feb 2020),1,90 days,3,Current,0,True,92
+Before COVID (to Feb 2020),1,90 days,3,Ended in default,8,False,2
+Before COVID (to Feb 2020),1,90 days,3,Paid off,7,False,45
+Before COVID (to Feb 2020),1,90 days,3,Paid off,7,True,10
+Before COVID (to Feb 2020),1,90 days,3,Removed,9,False,1
+Before COVID (to Feb 2020),1,Current,0,120+ days,4,False,26
+Before COVID (to Feb 2020),1,Current,0,120+ days,4,True,6
+Before COVID (to Feb 2020),1,Current,0,30 days,1,False,22630
+Before COVID (to Feb 2020),1,Current,0,30 days,1,True,878
+Before COVID (to Feb 2020),1,Current,0,60 days,2,False,125
+Before COVID (to Feb 2020),1,Current,0,60 days,2,True,12
+Before COVID (to Feb 2020),1,Current,0,90 days,3,False,21
+Before COVID (to Feb 2020),1,Current,0,90 days,3,True,4
+Before COVID (to Feb 2020),1,Current,0,Current,0,False,6450836
+Before COVID (to Feb 2020),1,Current,0,Current,0,True,322
+Before COVID (to Feb 2020),1,Current,0,Paid off,7,False,55463
+Before COVID (to Feb 2020),1,Current,0,Paid off,7,True,1
+Before COVID (to Feb 2020),1,Current,0,Removed,9,False,316
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,120+ days,4,False,5639
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,120+ days,4,True,52085
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,30 days,1,False,65
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,30 days,1,True,269
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,60 days,2,False,30
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,60 days,2,True,139
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,90 days,3,False,39
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,90 days,3,True,233
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,Current,0,False,675
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,Current,0,True,5054
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,Ended in default,8,False,29
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,Home taken,5,False,18
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,Home taken,5,True,2
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,Paid off,7,False,105
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,Paid off,7,True,618
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,Removed,9,False,19
+COVID years (Mar 2020 to Dec 2021),2,120+ days,4,Removed,9,True,18
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,120+ days,4,False,3
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,120+ days,4,True,13
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,30 days,1,False,5120
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,30 days,1,True,4051
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,60 days,2,False,1750
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,60 days,2,True,11890
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,90 days,3,False,8
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,90 days,3,True,14
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,Current,0,False,8400
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,Current,0,True,3517
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,Paid off,7,False,626
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,Paid off,7,True,232
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,Removed,9,False,5
+COVID years (Mar 2020 to Dec 2021),2,30 days,1,Removed,9,True,4
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,120+ days,4,False,3
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,120+ days,4,True,20
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,30 days,1,False,394
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,30 days,1,True,613
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,60 days,2,False,725
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,60 days,2,True,2081
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,90 days,3,False,770
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,90 days,3,True,10022
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,Current,0,False,581
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,Current,0,True,1719
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,Home taken,5,False,1
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,Paid off,7,False,67
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,Paid off,7,True,163
+COVID years (Mar 2020 to Dec 2021),2,60 days,2,Removed,9,True,4
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,120+ days,4,False,543
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,120+ days,4,True,8118
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,30 days,1,False,59
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,30 days,1,True,131
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,60 days,2,False,87
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,60 days,2,True,316
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,90 days,3,False,226
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,90 days,3,True,1608
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,Current,0,False,159
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,Current,0,True,1460
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,Paid off,7,False,23
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,Paid off,7,True,161
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,Removed,9,False,1
+COVID years (Mar 2020 to Dec 2021),2,90 days,3,Removed,9,True,4
+COVID years (Mar 2020 to Dec 2021),2,Current,0,120+ days,4,False,14
+COVID years (Mar 2020 to Dec 2021),2,Current,0,120+ days,4,True,10
+COVID years (Mar 2020 to Dec 2021),2,Current,0,30 days,1,False,10522
+COVID years (Mar 2020 to Dec 2021),2,Current,0,30 days,1,True,13859
+COVID years (Mar 2020 to Dec 2021),2,Current,0,60 days,2,False,27
+COVID years (Mar 2020 to Dec 2021),2,Current,0,60 days,2,True,60
+COVID years (Mar 2020 to Dec 2021),2,Current,0,90 days,3,False,7
+COVID years (Mar 2020 to Dec 2021),2,Current,0,90 days,3,True,8
+COVID years (Mar 2020 to Dec 2021),2,Current,0,Current,0,False,2773432
+COVID years (Mar 2020 to Dec 2021),2,Current,0,Current,0,True,16510
+COVID years (Mar 2020 to Dec 2021),2,Current,0,Home taken,5,True,1
+COVID years (Mar 2020 to Dec 2021),2,Current,0,Paid off,7,False,98600
+COVID years (Mar 2020 to Dec 2021),2,Current,0,Paid off,7,True,413
+COVID years (Mar 2020 to Dec 2021),2,Current,0,Removed,9,False,176
+COVID years (Mar 2020 to Dec 2021),2,Current,0,Removed,9,True,3

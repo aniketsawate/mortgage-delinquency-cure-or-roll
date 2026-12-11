@@ -1,0 +1,2 @@
+loans_in_sample,monthly_rows,first_month,last_month,loans_ended,loans_active_at_end,newly_late_events,study_events,training_events,test_events
+250000,13641213,2015-01-01,2026-03-01,187914,62086,70359,34428,17584,16844

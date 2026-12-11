@@ -1,0 +1,122 @@
+period,factor,band,band_order,events,serious_rolls,cured_next_month,serious_roll_pct,cured_next_month_pct
+After COVID,Credit score at start,640 to 679,2,3350,395,1737,11.79,51.85
+After COVID,Credit score at start,680 to 719,3,4976,560,2837,11.25,57.01
+After COVID,Credit score at start,720 to 759,4,3809,377,2298,9.90,60.33
+After COVID,Credit score at start,760 or more,5,3453,328,2289,9.50,66.29
+After COVID,Credit score at start,Below 640,1,1248,153,646,12.26,51.76
+After COVID,Debt-to-income at start,30% to 39%,2,5333,550,3072,10.31,57.60
+After COVID,Debt-to-income at start,40% to 45%,3,5296,650,2924,12.27,55.21
+After COVID,Debt-to-income at start,Below 30%,1,3253,321,2044,9.87,62.83
+After COVID,Debt-to-income at start,Over 45%,4,1972,193,1176,9.79,59.63
+After COVID,Debt-to-income at start,Unknown,9,990,100,595,10.10,60.10
+After COVID,First-time home buyer,No,1,12134,1180,7302,9.72,60.18
+After COVID,First-time home buyer,Yes,2,4710,634,2509,13.46,53.27
+After COVID,Interest rate,3.5% to 3.99%,2,3616,314,2318,8.68,64.10
+After COVID,Interest rate,4.0% to 4.49%,3,5143,560,3016,10.89,58.64
+After COVID,Interest rate,4.5% to 4.99%,4,4687,557,2598,11.88,55.43
+After COVID,Interest rate,5% or more,5,2458,321,1256,13.06,51.10
+After COVID,Interest rate,Below 3.5%,1,940,62,623,6.60,66.28
+After COVID,Late months in past 12,1 to 2,2,3693,278,2255,7.53,61.06
+After COVID,Late months in past 12,3 to 5,3,2739,369,1315,13.47,48.01
+After COVID,Late months in past 12,6 or more,4,2804,665,903,23.72,32.20
+After COVID,Late months in past 12,None,1,7608,502,5338,6.60,70.16
+After COVID,Loan age,0 to 12 months,1,434,134,165,30.88,38.02
+After COVID,Loan age,13 to 36 months,2,1277,234,679,18.32,53.17
+After COVID,Loan age,37 to 60 months,3,4247,415,2472,9.77,58.21
+After COVID,Loan age,Over 60 months,4,10886,1031,6495,9.47,59.66
+After COVID,Loan modified before,No,1,15266,1405,9189,9.20,60.19
+After COVID,Loan modified before,Yes,2,1578,409,622,25.92,39.42
+After COVID,Loan purpose,Cash-out refinance,3,3792,418,2164,11.02,57.07
+After COVID,Loan purpose,Purchase,1,9210,1061,5262,11.52,57.13
+After COVID,Loan purpose,"Refinance, no cash out",2,3842,335,2385,8.72,62.08
+After COVID,Loan-to-value at start,60% or less,1,2952,275,1856,9.32,62.87
+After COVID,Loan-to-value at start,61% to 80%,2,7967,813,4716,10.20,59.19
+After COVID,Loan-to-value at start,81% to 90%,3,1984,210,1115,10.58,56.20
+After COVID,Loan-to-value at start,Over 90%,4,3941,516,2124,13.09,53.89
+After COVID,Number of borrowers,One,1,11383,1346,6478,11.82,56.91
+After COVID,Number of borrowers,Two or more,2,5461,468,3333,8.57,61.03
+After COVID,Occupancy,Investment,3,1263,93,819,7.36,64.85
+After COVID,Occupancy,Own home,1,15130,1685,8695,11.14,57.47
+After COVID,Occupancy,Second home,2,451,36,297,7.98,65.85
+After COVID,Payment deferral before,No,1,14278,1422,8604,9.96,60.26
+After COVID,Payment deferral before,Yes,2,2566,392,1207,15.28,47.04
+All study events,Credit score at start,640 to 679,2,6982,766,3948,10.97,56.55
+All study events,Credit score at start,680 to 719,3,10257,968,6270,9.44,61.13
+All study events,Credit score at start,720 to 759,4,7420,664,4828,8.95,65.07
+All study events,Credit score at start,760 or more,5,6836,485,4960,7.09,72.56
+All study events,Credit score at start,Below 640,1,2925,318,1601,10.87,54.74
+All study events,Debt-to-income at start,30% to 39%,2,10639,966,6632,9.08,62.34
+All study events,Debt-to-income at start,40% to 45%,3,10708,1136,6419,10.61,59.95
+All study events,Debt-to-income at start,Below 30%,1,6566,511,4470,7.78,68.08
+All study events,Debt-to-income at start,Over 45%,4,3579,306,2292,8.55,64.04
+All study events,Debt-to-income at start,Unknown,9,2936,283,1798,9.64,61.24
+All study events,First-time home buyer,No,1,26254,2204,16987,8.39,64.70
+All study events,First-time home buyer,Yes,2,8174,998,4624,12.21,56.57
+All study events,Interest rate,3.5% to 3.99%,2,7426,538,5059,7.24,68.13
+All study events,Interest rate,4.0% to 4.49%,3,11493,1067,7242,9.28,63.01
+All study events,Interest rate,4.5% to 4.99%,4,9483,1009,5626,10.64,59.33
+All study events,Interest rate,5% or more,5,3912,460,2200,11.76,56.24
+All study events,Interest rate,Below 3.5%,1,2114,128,1484,6.05,70.20
+All study events,Late months in past 12,1 to 2,2,7012,571,4268,8.14,60.87
+All study events,Late months in past 12,3 to 5,3,4224,587,2011,13.90,47.61
+All study events,Late months in past 12,6 or more,4,3649,843,1166,23.10,31.95
+All study events,Late months in past 12,None,1,19543,1201,14166,6.15,72.49
+All study events,Loan age,0 to 12 months,1,7153,623,4960,8.71,69.34
+All study events,Loan age,13 to 36 months,2,10245,982,6472,9.59,63.17
+All study events,Loan age,37 to 60 months,3,6144,566,3684,9.21,59.96
+All study events,Loan age,Over 60 months,4,10886,1031,6495,9.47,59.66
+All study events,Loan modified before,No,1,32620,2734,20914,8.38,64.11
+All study events,Loan modified before,Yes,2,1808,468,697,25.88,38.55
+All study events,Loan purpose,Cash-out refinance,3,7725,713,4805,9.23,62.20
+All study events,Loan purpose,Purchase,1,17687,1776,10907,10.04,61.67
+All study events,Loan purpose,"Refinance, no cash out",2,9016,713,5899,7.91,65.43
+All study events,Loan-to-value at start,60% or less,1,5955,453,4028,7.61,67.64
+All study events,Loan-to-value at start,61% to 80%,2,16671,1416,10706,8.49,64.22
+All study events,Loan-to-value at start,81% to 90%,3,4230,407,2580,9.62,60.99
+All study events,Loan-to-value at start,Over 90%,4,7572,926,4297,12.23,56.75
+All study events,Number of borrowers,One,1,22643,2401,13771,10.60,60.82
+All study events,Number of borrowers,Two or more,2,11785,801,7840,6.80,66.53
+All study events,Occupancy,Investment,3,2713,161,1935,5.93,71.32
+All study events,Occupancy,Own home,1,30735,2975,18984,9.68,61.77
+All study events,Occupancy,Second home,2,980,66,692,6.73,70.61
+All study events,Payment deferral before,No,1,31804,2801,20386,8.81,64.10
+All study events,Payment deferral before,Yes,2,2624,401,1225,15.28,46.68
+Before COVID,Credit score at start,640 to 679,2,3632,371,2211,10.21,60.88
+Before COVID,Credit score at start,680 to 719,3,5281,408,3433,7.73,65.01
+Before COVID,Credit score at start,720 to 759,4,3611,287,2530,7.95,70.06
+Before COVID,Credit score at start,760 or more,5,3383,157,2671,4.64,78.95
+Before COVID,Credit score at start,Below 640,1,1677,165,955,9.84,56.95
+Before COVID,Debt-to-income at start,30% to 39%,2,5306,416,3560,7.84,67.09
+Before COVID,Debt-to-income at start,40% to 45%,3,5412,486,3495,8.98,64.58
+Before COVID,Debt-to-income at start,Below 30%,1,3313,190,2426,5.73,73.23
+Before COVID,Debt-to-income at start,Over 45%,4,1607,113,1116,7.03,69.45
+Before COVID,Debt-to-income at start,Unknown,9,1946,183,1203,9.40,61.82
+Before COVID,First-time home buyer,No,1,14120,1024,9685,7.25,68.59
+Before COVID,First-time home buyer,Yes,2,3464,364,2115,10.51,61.06
+Before COVID,Interest rate,3.5% to 3.99%,2,3810,224,2741,5.88,71.94
+Before COVID,Interest rate,4.0% to 4.49%,3,6350,507,4226,7.98,66.55
+Before COVID,Interest rate,4.5% to 4.99%,4,4796,452,3028,9.42,63.14
+Before COVID,Interest rate,5% or more,5,1454,139,944,9.56,64.92
+Before COVID,Interest rate,Below 3.5%,1,1174,66,861,5.62,73.34
+Before COVID,Late months in past 12,1 to 2,2,3319,293,2013,8.83,60.65
+Before COVID,Late months in past 12,3 to 5,3,1485,218,696,14.68,46.87
+Before COVID,Late months in past 12,6 or more,4,845,178,263,21.07,31.12
+Before COVID,Late months in past 12,None,1,11935,699,8828,5.86,73.97
+Before COVID,Loan age,0 to 12 months,1,6719,489,4795,7.28,71.36
+Before COVID,Loan age,13 to 36 months,2,8968,748,5793,8.34,64.60
+Before COVID,Loan age,37 to 60 months,3,1897,151,1212,7.96,63.89
+Before COVID,Loan modified before,No,1,17354,1329,11725,7.66,67.56
+Before COVID,Loan modified before,Yes,2,230,59,75,25.65,32.61
+Before COVID,Loan purpose,Cash-out refinance,3,3933,295,2641,7.50,67.15
+Before COVID,Loan purpose,Purchase,1,8477,715,5645,8.43,66.59
+Before COVID,Loan purpose,"Refinance, no cash out",2,5174,378,3514,7.31,67.92
+Before COVID,Loan-to-value at start,60% or less,1,3003,178,2172,5.93,72.33
+Before COVID,Loan-to-value at start,61% to 80%,2,8704,603,5990,6.93,68.82
+Before COVID,Loan-to-value at start,81% to 90%,3,2246,197,1465,8.77,65.23
+Before COVID,Loan-to-value at start,Over 90%,4,3631,410,2173,11.29,59.85
+Before COVID,Number of borrowers,One,1,11260,1055,7293,9.37,64.77
+Before COVID,Number of borrowers,Two or more,2,6324,333,4507,5.27,71.27
+Before COVID,Occupancy,Investment,3,1450,68,1116,4.69,76.97
+Before COVID,Occupancy,Own home,1,15605,1290,10289,8.27,65.93
+Before COVID,Occupancy,Second home,2,529,30,395,5.67,74.67
+Before COVID,Payment deferral before,No,1,17526,1379,11782,7.87,67.23

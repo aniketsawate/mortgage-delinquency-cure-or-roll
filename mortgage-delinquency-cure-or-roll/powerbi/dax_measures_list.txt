@@ -1,0 +1,30 @@
+# DAX Measures
+
+Total: 17 retained measures
+
+## Facts
+1. Loans in sample
+
+## Monthly status
+2. Active loans
+3. Late 30+ %
+4. Late 90+ %
+5. Active loans (last month)
+6. Late 30+ % (last month)
+7. Late 90+ % (last month)
+
+## Roll matrix
+8. Loans moved
+9. Roll rate %
+
+## Event outcomes
+10. All newly late events
+11. Study events
+12. Serious rolls (study)
+13. Serious roll %
+14. Cured next month %
+15. Cured in 6 months %
+16. Outcome share %
+
+## Segment rates
+17. Segment roll %

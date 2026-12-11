@@ -1,0 +1,14 @@
+-- 01_create_raw_tables.sql
+
+CREATE SCHEMA IF NOT EXISTS raw;
+CREATE SCHEMA IF NOT EXISTS stg;
+CREATE SCHEMA IF NOT EXISTS mart;
+
+DROP TABLE IF EXISTS raw.orig;
+DROP TABLE IF EXISTS raw.perf;
+
+CREATE TABLE raw.orig (
+    credit_score                 TEXT,       first_payment_date           TEXT,       first_time_homebuyer_flag    TEXT,       maturity_date                TEXT,       msa                          TEXT,       mi_pct                       TEXT,       number_of_units              TEXT,       occupancy_status             TEXT,       cltv                         TEXT,       dti                          TEXT,       original_upb                 TEXT,       ltv                          TEXT,       original_interest_rate       TEXT,       channel                      TEXT,       prepayment_penalty_flag      TEXT,       amortization_type            TEXT,       property_state               TEXT,       property_type                TEXT,       postal_code                  TEXT,       loan_id                      TEXT,       loan_purpose                 TEXT,       original_loan_term           TEXT,       number_of_borrowers          TEXT,       seller_name                  TEXT,       super_conforming_flag        TEXT,       pre_harp_loan_id             TEXT,       special_eligibility_program  TEXT,       harp_indicator               TEXT,       property_valuation_method    TEXT,       interest_only_indicator      TEXT,       vantagescore_4               TEXT    );
+
+CREATE TABLE raw.perf (
+    loan_id                      TEXT,       period                       TEXT,       current_upb                  TEXT,       delinquency_status           TEXT,       loan_age                     TEXT,       remaining_months             TEXT,       defect_settlement_date       TEXT,       modification_flag            TEXT,       zero_balance_code            TEXT,       zero_balance_date            TEXT,       current_interest_rate        TEXT,       non_interest_bearing_upb     TEXT,       ddlpi                        TEXT,       mi_recoveries                TEXT,       net_sale_proceeds            TEXT,       non_mi_recoveries            TEXT,       total_expenses               TEXT,       legal_costs                  TEXT,       maintenance_costs            TEXT,       taxes_insurance              TEXT,       misc_expenses                TEXT,       actual_loss                  TEXT,       cumulative_mod_cost          TEXT,       rate_step_indicator          TEXT,       payment_deferral_flag        TEXT,       eltv                         TEXT,       zero_balance_removal_upb     TEXT,       delinquent_accrued_interest  TEXT,       disaster_delinquency_flag    TEXT,       borrower_assistance_plan     TEXT,       current_mod_cost             TEXT,       interest_bearing_upb         TEXT,       mi_cancellation_flag         TEXT,       servicer_name                TEXT,       bankruptcy_cramdown_costs    TEXT    );
